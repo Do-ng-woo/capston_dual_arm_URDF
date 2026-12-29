@@ -1,0 +1,742 @@
+[
+  {
+    "body1": "base_link",
+    "body2": "left_caster_fork_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "base_link",
+    "body2": "left_drive_wheel_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "base_link",
+    "body2": "left_shoulder_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "base_link",
+    "body2": "right_caster_fork_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "base_link",
+    "body2": "right_drive_wheel_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "base_link",
+    "body2": "right_shoulder_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_caster_fork_1",
+    "body2": "left_caster_wheel_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_crank_a_1",
+    "body2": "left_crank_b_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_crank_a_1",
+    "body2": "left_rod_a_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_crank_a_1",
+    "body2": "left_rod_b_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_crank_a_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_crank_a_1",
+    "body2": "left_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_crank_a_1",
+    "body2": "left_wrist_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_crank_b_1",
+    "body2": "left_rod_a_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_crank_b_1",
+    "body2": "left_rod_b_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_crank_b_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_crank_b_1",
+    "body2": "left_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_crank_b_1",
+    "body2": "left_wrist_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_elbow_pitch_1",
+    "body2": "left_shoulder_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_elbow_pitch_1",
+    "body2": "left_wrist_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_inner_coupler_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_inner_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_inner_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_inner_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_outer_coupler_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_gripper_horn_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_inner_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_inner_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_inner_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_coupler_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_finger_1",
+    "body2": "left_inner_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_finger_1",
+    "body2": "left_inner_rocker_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_inner_finger_1",
+    "body2": "left_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_finger_1",
+    "body2": "left_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_finger_1",
+    "body2": "left_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_finger_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_finger_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_follower_1",
+    "body2": "left_inner_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_follower_1",
+    "body2": "left_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_follower_1",
+    "body2": "left_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_follower_1",
+    "body2": "left_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_follower_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_follower_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_inner_rocker_1",
+    "body2": "left_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_rocker_1",
+    "body2": "left_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_rocker_1",
+    "body2": "left_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_rocker_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_inner_rocker_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_outer_coupler_1",
+    "body2": "left_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_outer_coupler_1",
+    "body2": "left_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_outer_coupler_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_outer_coupler_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_outer_finger_1",
+    "body2": "left_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_outer_finger_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_outer_finger_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_outer_follower_1",
+    "body2": "left_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_outer_follower_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_outer_rocker_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_rod_a_1",
+    "body2": "left_rod_b_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_rod_a_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_rod_a_1",
+    "body2": "left_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_rod_a_1",
+    "body2": "left_wrist_yaw_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_rod_b_1",
+    "body2": "left_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_rod_b_1",
+    "body2": "left_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_rod_b_1",
+    "body2": "left_wrist_yaw_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_shoulder_pitch_1",
+    "body2": "left_shoulder_roll_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_shoulder_roll_1",
+    "body2": "left_shoulder_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_wrist_pitch_1",
+    "body2": "left_wrist_roll_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "left_wrist_pitch_1",
+    "body2": "left_wrist_yaw_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "left_wrist_roll_1",
+    "body2": "left_wrist_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_caster_fork_1",
+    "body2": "right_caster_wheel_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_crank_a_1",
+    "body2": "right_crank_b_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_crank_a_1",
+    "body2": "right_rod_a_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_crank_a_1",
+    "body2": "right_rod_b_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_crank_a_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_crank_a_1",
+    "body2": "right_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_crank_a_1",
+    "body2": "right_wrist_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_crank_b_1",
+    "body2": "right_rod_a_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_crank_b_1",
+    "body2": "right_rod_b_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_crank_b_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_crank_b_1",
+    "body2": "right_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_crank_b_1",
+    "body2": "right_wrist_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_elbow_pitch_1",
+    "body2": "right_shoulder_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_elbow_pitch_1",
+    "body2": "right_wrist_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_inner_coupler_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_inner_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_inner_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_inner_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_outer_coupler_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_gripper_horn_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_inner_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_inner_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_inner_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_coupler_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_finger_1",
+    "body2": "right_inner_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_finger_1",
+    "body2": "right_inner_rocker_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_inner_finger_1",
+    "body2": "right_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_finger_1",
+    "body2": "right_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_finger_1",
+    "body2": "right_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_finger_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_finger_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_follower_1",
+    "body2": "right_inner_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_follower_1",
+    "body2": "right_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_follower_1",
+    "body2": "right_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_follower_1",
+    "body2": "right_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_follower_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_follower_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_inner_rocker_1",
+    "body2": "right_outer_coupler_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_rocker_1",
+    "body2": "right_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_rocker_1",
+    "body2": "right_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_rocker_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_inner_rocker_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_outer_coupler_1",
+    "body2": "right_outer_finger_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_outer_coupler_1",
+    "body2": "right_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_outer_coupler_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_outer_coupler_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_outer_finger_1",
+    "body2": "right_outer_follower_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_outer_finger_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_outer_finger_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_outer_follower_1",
+    "body2": "right_outer_rocker_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_outer_follower_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_outer_rocker_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_rod_a_1",
+    "body2": "right_rod_b_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_rod_a_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_rod_a_1",
+    "body2": "right_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_rod_a_1",
+    "body2": "right_wrist_yaw_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_rod_b_1",
+    "body2": "right_wrist_pitch_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_rod_b_1",
+    "body2": "right_wrist_roll_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_rod_b_1",
+    "body2": "right_wrist_yaw_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_shoulder_pitch_1",
+    "body2": "right_shoulder_roll_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_shoulder_roll_1",
+    "body2": "right_shoulder_yaw_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_wrist_pitch_1",
+    "body2": "right_wrist_roll_1",
+    "reason": "direct_joint"
+  },
+  {
+    "body1": "right_wrist_pitch_1",
+    "body2": "right_wrist_yaw_1",
+    "reason": "closed_loop_internal"
+  },
+  {
+    "body1": "right_wrist_roll_1",
+    "body2": "right_wrist_yaw_1",
+    "reason": "direct_joint"
+  }
+]

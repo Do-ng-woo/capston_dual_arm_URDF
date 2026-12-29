@@ -1,0 +1,322 @@
+{
+  "passed": true,
+  "completed": true,
+  "failure": null,
+  "simulation_seconds": 17,
+  "wall_seconds": 21.4444658970001,
+  "gravity_z": 0.0,
+  "open_loop_negative_control": false,
+  "solver": "DART PGS",
+  "timestep_s": 0.001,
+  "tolerance_mm": 0.5,
+  "max_closure_error_mm": 0.0022469166084733935,
+  "per_closure_max_mm": {
+    "left_rod_a_closure": 0.00044004474560617506,
+    "left_rod_b_closure": 0.00033383182293032646,
+    "left_outer_follower_closure": 0.001280385788578953,
+    "left_inner_follower_closure": 0.0015858800003488917,
+    "left_outer_coupler_closure": 0.0022468366026046913,
+    "left_inner_coupler_closure": 0.002223132956151377,
+    "right_rod_a_closure": 0.0004400376922643762,
+    "right_rod_b_closure": 0.0003338451337857837,
+    "right_outer_follower_closure": 0.001278778709780548,
+    "right_inner_follower_closure": 0.0015827882718396236,
+    "right_outer_coupler_closure": 0.0022469166084733935,
+    "right_inner_coupler_closure": 0.0022229060904037632
+  },
+  "joint_ranges_deg": {
+    "left_crank_a_joint": [
+      -12.459834154681548,
+      7.000671053892935
+    ],
+    "left_crank_b_joint": [
+      -0.006971787377794855,
+      19.817845873862126
+    ],
+    "left_gripper_horn_joint": [
+      -1.9127983055211875e-05,
+      29.884011922232325
+    ],
+    "right_crank_a_joint": [
+      -7.000777017870606,
+      12.459822550774415
+    ],
+    "right_crank_b_joint": [
+      -19.817777988196575,
+      0.0069719054400167
+    ],
+    "right_gripper_horn_joint": [
+      -29.88396715345072,
+      1.914860979829488e-05
+    ],
+    "left_wrist_pitch_joint": [
+      -0.004994543310373221,
+      10.00140603732051
+    ],
+    "left_wrist_roll_joint": [
+      -0.005602024960400902,
+      5.000073386249239
+    ],
+    "left_outer_rocker_joint": [
+      -13.305966602134998,
+      0.0013186864528175908
+    ],
+    "left_inner_rocker_joint": [
+      -0.0009183849821015318,
+      10.63921962512645
+    ],
+    "left_outer_follower_joint": [
+      -13.306864868416696,
+      0.002384423002963463
+    ],
+    "left_inner_follower_joint": [
+      -0.0016176365265936463,
+      10.638784112994214
+    ],
+    "right_wrist_pitch_joint": [
+      -0.004994532990644109,
+      10.00140598729351
+    ],
+    "right_wrist_roll_joint": [
+      -5.000073440871503,
+      0.005599680448061737
+    ],
+    "right_outer_rocker_joint": [
+      -0.0013159089476674592,
+      13.305946845700102
+    ],
+    "right_inner_rocker_joint": [
+      -10.638693460497867,
+      0.0009108334743168843
+    ],
+    "right_outer_follower_joint": [
+      -0.002370087420363426,
+      13.306874578804821
+    ],
+    "right_inner_follower_joint": [
+      -10.638243398402912,
+      0.001604536229556971
+    ]
+  },
+  "motor_motion_ok": true,
+  "peak_motor_tracking_error_deg": 2.0192662425538583,
+  "fixture": {
+    "world": "caston_loop_validation",
+    "model": "caston_loop_test",
+    "timestep": 0.001,
+    "gravity": 0.0,
+    "closures": [
+      {
+        "name": "left_rod_a_closure",
+        "a": "left_rod_a_1",
+        "b": "left_wrist_pitch_1",
+        "local_a": [
+          -4.0000000001150227e-07,
+          3.3799999999695185e-06,
+          -0.09675004340000001
+        ],
+        "local_b": [
+          0.039999599999999996,
+          0.03300338,
+          -0.026000043399999978
+        ],
+        "virtual_link": "left_rod_a_closure_virtual_link"
+      },
+      {
+        "name": "left_rod_b_closure",
+        "a": "left_rod_b_1",
+        "b": "left_wrist_pitch_1",
+        "local_a": [
+          -3.999999999837467e-07,
+          3.3799999999695185e-06,
+          -0.06825004339999999
+        ],
+        "local_b": [
+          -0.04000039999999999,
+          0.03300338,
+          -0.026000043399999978
+        ],
+        "virtual_link": "left_rod_b_closure_virtual_link"
+      },
+      {
+        "name": "left_outer_follower_closure",
+        "a": "left_outer_follower_1",
+        "b": "left_outer_finger_1",
+        "local_a": [
+          -0.0200004,
+          1.3877787807814457e-17,
+          -0.034641499999999964
+        ],
+        "local_b": [
+          0.011499599999999999,
+          1.3877787807814457e-17,
+          5.000000000421334e-07
+        ],
+        "virtual_link": "left_outer_follower_closure_virtual_link"
+      },
+      {
+        "name": "left_inner_follower_closure",
+        "a": "left_inner_follower_1",
+        "b": "left_inner_finger_1",
+        "local_a": [
+          0.019999600000000034,
+          1.3877787807814457e-17,
+          -0.034641499999999964
+        ],
+        "local_b": [
+          -0.011500399999999966,
+          1.3877787807814457e-17,
+          5.000000000421334e-07
+        ],
+        "virtual_link": "left_inner_follower_closure_virtual_link"
+      },
+      {
+        "name": "left_outer_coupler_closure",
+        "a": "left_outer_coupler_1",
+        "b": "left_outer_rocker_1",
+        "local_a": [
+          0.032446699999999995,
+          1.3877787807814457e-17,
+          0.0036142000000000396
+        ],
+        "local_b": [
+          0.010439699999999996,
+          -0.002559999999999979,
+          0.018355200000000044
+        ],
+        "virtual_link": "left_outer_coupler_closure_virtual_link"
+      },
+      {
+        "name": "left_inner_coupler_closure",
+        "a": "left_inner_coupler_1",
+        "b": "left_inner_rocker_1",
+        "local_a": [
+          -0.03250479999999997,
+          1.3877787807814457e-17,
+          -0.0030475999999999837
+        ],
+        "local_b": [
+          -0.010419799999999979,
+          -0.002559999999999979,
+          0.018536400000000036
+        ],
+        "virtual_link": "left_inner_coupler_closure_virtual_link"
+      },
+      {
+        "name": "right_rod_a_closure",
+        "a": "right_rod_a_1",
+        "b": "right_wrist_pitch_1",
+        "local_a": [
+          -3.999999999559911e-07,
+          3.3799999999695185e-06,
+          -0.09675004340000001
+        ],
+        "local_b": [
+          -0.040000399999999964,
+          0.03300338,
+          -0.026000043399999978
+        ],
+        "virtual_link": "right_rod_a_closure_virtual_link"
+      },
+      {
+        "name": "right_rod_b_closure",
+        "a": "right_rod_b_1",
+        "b": "right_wrist_pitch_1",
+        "local_a": [
+          -3.999999999837467e-07,
+          3.3799999999695185e-06,
+          -0.06825004339999999
+        ],
+        "local_b": [
+          0.039999600000000024,
+          0.03300338,
+          -0.026000043399999978
+        ],
+        "virtual_link": "right_rod_b_closure_virtual_link"
+      },
+      {
+        "name": "right_outer_follower_closure",
+        "a": "right_outer_follower_1",
+        "b": "right_outer_finger_1",
+        "local_a": [
+          0.019999600000000034,
+          1.3877787807814457e-17,
+          -0.034641499999999964
+        ],
+        "local_b": [
+          -0.011500399999999966,
+          1.3877787807814457e-17,
+          5.000000000421334e-07
+        ],
+        "virtual_link": "right_outer_follower_closure_virtual_link"
+      },
+      {
+        "name": "right_inner_follower_closure",
+        "a": "right_inner_follower_1",
+        "b": "right_inner_finger_1",
+        "local_a": [
+          -0.0200004,
+          1.3877787807814457e-17,
+          -0.034641499999999964
+        ],
+        "local_b": [
+          0.011499599999999999,
+          1.3877787807814457e-17,
+          5.000000000421334e-07
+        ],
+        "virtual_link": "right_inner_follower_closure_virtual_link"
+      },
+      {
+        "name": "right_outer_coupler_closure",
+        "a": "right_outer_coupler_1",
+        "b": "right_outer_rocker_1",
+        "local_a": [
+          -0.03244749999999996,
+          1.3877787807814457e-17,
+          0.0036142000000000396
+        ],
+        "local_b": [
+          -0.010440499999999964,
+          -0.002559999999999979,
+          0.018355200000000044
+        ],
+        "virtual_link": "right_outer_coupler_closure_virtual_link"
+      },
+      {
+        "name": "right_inner_coupler_closure",
+        "a": "right_inner_coupler_1",
+        "b": "right_inner_rocker_1",
+        "local_a": [
+          0.032505000000000006,
+          1.3877787807814457e-17,
+          -0.0030475999999999837
+        ],
+        "local_b": [
+          0.010419000000000012,
+          -0.002559999999999979,
+          0.018536400000000036
+        ],
+        "virtual_link": "right_inner_coupler_closure_virtual_link"
+      }
+    ],
+    "motors": [
+      "left_crank_a_joint",
+      "left_crank_b_joint",
+      "left_gripper_horn_joint",
+      "right_crank_a_joint",
+      "right_crank_b_joint",
+      "right_gripper_horn_joint"
+    ],
+    "added_virtual_mass_kg": 0.012,
+    "locked_other_joints": true,
+    "collisions": false
+  },
+  "limitations": [
+    "No collisions",
+    "Non-wrist/gripper joints locked",
+    "12 virtual links add 0.012 kg",
+    "Spherical joints do not model PHS5 tilt stops",
+    "Residual sampled every 10 physics steps",
+    "Limited trajectory; does not validate full workspace or hardware limits"
+  ]
+}

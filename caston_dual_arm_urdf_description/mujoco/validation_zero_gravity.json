@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "failure": null,
+  "mujoco_version": "4.2.0",
+  "simulation_seconds": 16.999999999997794,
+  "requested_seconds": 17.0,
+  "wall_seconds": 1.3016236830003436,
+  "gravity_z": 0.0,
+  "contacts_enabled": false,
+  "open_loop_negative_control": false,
+  "timestep_s": 0.001,
+  "initial_max_closure_error_mm": 7.97218214573518e-14,
+  "max_closure_error_mm": 0.017418945149000397,
+  "tolerance_mm": 0.5,
+  "per_closure_max_mm": {
+    "left_rod_a_closure": 0.0003572734264758193,
+    "left_rod_b_closure": 0.0005397910640252146,
+    "left_outer_follower_closure": 0.004887500122653593,
+    "left_inner_follower_closure": 0.0038943760962003734,
+    "left_outer_coupler_closure": 0.017417785955625997,
+    "left_inner_coupler_closure": 0.007986185502746209,
+    "right_rod_a_closure": 0.00035725889471335603,
+    "right_rod_b_closure": 0.0005398054120905841,
+    "right_outer_follower_closure": 0.004886974346635949,
+    "right_inner_follower_closure": 0.0038946235370690297,
+    "right_outer_coupler_closure": 0.017418945149000397,
+    "right_inner_coupler_closure": 0.00798017002800781
+  },
+  "joint_ranges_deg": {
+    "left_crank_a_joint": [
+      -12.458382321699135,
+      7.00008807583181
+    ],
+    "left_crank_b_joint": [
+      -0.005620415578119799,
+      19.81589210344376
+    ],
+    "left_gripper_horn_joint": [
+      -0.00030278342967952833,
+      29.91062428091336
+    ],
+    "right_crank_a_joint": [
+      -7.00019389741267,
+      12.458370751188768
+    ],
+    "right_crank_b_joint": [
+      -19.815824119031046,
+      0.005620447142862072
+    ],
+    "right_gripper_horn_joint": [
+      -29.910625694057806,
+      0.0003027998956328278
+    ],
+    "left_wrist_pitch_joint": [
+      -0.004208917590342786,
+      10.00072618246987
+    ],
+    "left_wrist_roll_joint": [
+      -0.005967366195265143,
+      4.9998614941757715
+    ],
+    "left_outer_rocker_joint": [
+      -13.31580054647802,
+      0.001183014671558029
+    ],
+    "left_inner_rocker_joint": [
+      -0.0010224008185127642,
+      10.6463919619447
+    ],
+    "left_outer_follower_joint": [
+      -13.316198206052887,
+      0.0008433794307612964
+    ],
+    "left_inner_follower_joint": [
+      -0.0006761852397529689,
+      10.646715462500094
+    ],
+    "right_wrist_pitch_joint": [
+      -0.004208903602799918,
+      10.000726133491007
+    ],
+    "right_wrist_roll_joint": [
+      -4.999861461075204,
+      0.0059649042434046975
+    ],
+    "right_outer_rocker_joint": [
+      -0.0011830427338572415,
+      13.315805058756943
+    ],
+    "right_inner_rocker_joint": [
+      -10.64588457389426,
+      0.001021710098919283
+    ],
+    "right_outer_follower_joint": [
+      -0.0008434483574386413,
+      13.31623488907264
+    ],
+    "right_inner_follower_joint": [
+      -10.646187137173829,
+      0.0006754536670882942
+    ]
+  },
+  "motor_motion_ok": true,
+  "peak_motor_tracking_error_deg": 1.5094624885868315,
+  "max_contacts": 0,
+  "max_penetration_mm": 0.0,
+  "runtime_warning_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "locked_joints": [
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_pitch_joint",
+    "left_wrist_yaw_joint",
+    "left_caster_fork_joint",
+    "left_caster_wheel_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_pitch_joint",
+    "right_wrist_yaw_joint",
+    "right_drive_wheel_joint",
+    "right_caster_fork_joint",
+    "right_caster_wheel_joint",
+    "left_drive_wheel_joint"
+  ],
+  "original_model": {
+    "bodies": 47,
+    "joints": 46,
+    "motors": 16,
+    "loop_constraints": 12,
+    "geoms": 2704
+  },
+  "fixture": "/home/dongwoo/capston_dual_arm_urdf/caston_dual_arm_urdf_description/mujoco_validation/fixture_zero_gravity.xml",
+  "limitations": [
+    "Base fixed; other arm and wheel joints locked",
+    "Damping set to 0.002 for Gazebo fixture comparison",
+    "Contact geometry is the existing voxel proxy approximation",
+    "PHS5 tilt stops, rod twist and TPU deformation not modeled",
+    "17-second limited trajectory; residuals sampled every 10 ms",
+    "Loop residual pass does not certify tracking or collision clearance"
+  ]
+}

@@ -1,0 +1,28 @@
+.venv/
+.venv-isaac/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+
+# Local ROS build outputs
+/build/
+/install/
+/log/
+
+# Local logs; keep checked-in model validation JSON/CSV records
+*.log
+
+# Regenerated fixtures and live viewer state
+/caston_dual_arm_urdf_description/gazebo/closed_loop_gui.json
+/caston_dual_arm_urdf_description/gazebo/closed_loop_gui.sdf
+/caston_dual_arm_urdf_description/gazebo/closed_loop_validation.*
+/caston_dual_arm_urdf_description/gazebo/open_loop_control.*
+/caston_dual_arm_urdf_description/gazebo/gui.config
+/caston_dual_arm_urdf_description/mujoco/fixture_*.xml
+/caston_dual_arm_urdf_description/mujoco/gui_runtime.json

@@ -1,0 +1,62 @@
+{
+  "prepared": true,
+  "usd_composition_verified": true,
+  "physx_simulation_executed": false,
+  "fixture": "/home/dongwoo/capston_dual_arm_urdf/caston_dual_arm_urdf_description/isaac_validation/closed_loop_first_test.usda",
+  "source": "/home/dongwoo/capston_dual_arm_urdf/caston_dual_arm_urdf_description/caston_dual_arm_isaac.usda",
+  "locked_joints": [
+    "left_shoulder_pitch_joint",
+    "left_shoulder_roll_joint",
+    "left_shoulder_yaw_joint",
+    "left_elbow_pitch_joint",
+    "left_wrist_yaw_joint",
+    "left_caster_fork_joint",
+    "left_caster_wheel_joint",
+    "right_shoulder_pitch_joint",
+    "right_shoulder_roll_joint",
+    "right_shoulder_yaw_joint",
+    "right_elbow_pitch_joint",
+    "right_wrist_yaw_joint",
+    "right_drive_wheel_joint",
+    "right_caster_fork_joint",
+    "right_caster_wheel_joint",
+    "left_drive_wheel_joint"
+  ],
+  "driven_joints": [
+    "left_gripper_horn_joint",
+    "left_crank_a_joint",
+    "left_crank_b_joint",
+    "right_gripper_horn_joint",
+    "right_crank_a_joint",
+    "right_crank_b_joint"
+  ],
+  "excluded_closure_joints": [
+    "left_rod_a_closure",
+    "left_rod_b_closure",
+    "left_outer_follower_closure",
+    "left_inner_follower_closure",
+    "left_outer_coupler_closure",
+    "left_inner_coupler_closure",
+    "right_rod_a_closure",
+    "right_rod_b_closure",
+    "right_outer_follower_closure",
+    "right_inner_follower_closure",
+    "right_outer_coupler_closure",
+    "right_inner_coupler_closure"
+  ],
+  "disabled_colliders": 2657,
+  "gravity": 0.0,
+  "torque_caps_nm": {
+    "crank": 0.3,
+    "gripper": 0.05
+  },
+  "initial_target_degrees": 0.0,
+  "drive_stiffness": 0.02,
+  "drive_damping": 0.001,
+  "next_test": "Start with neutral settling, then pitch 5 deg, roll 2 deg and gripper 5 deg; measure all 12 closure anchors",
+  "limitations": [
+    "USD composition verified only; PhysX parsing and dynamics not tested",
+    "Drive gains and caps are provisional first-test settings",
+    "Collisions and gravity disabled; other arm/wheel joints fixed"
+  ]
+}

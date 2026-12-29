@@ -1,0 +1,1320 @@
+<?xml version="1.0" ?>
+<robot name="caston_dual_arm_urdf" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find caston_dual_arm_urdf_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find caston_dual_arm_urdf_description)/urdf/caston_dual_arm_urdf.trans" />
+<xacro:include filename="$(find caston_dual_arm_urdf_description)/urdf/caston_dual_arm_urdf.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.0036036024250869357 0.09854081456396836 0.013157519534223108" rpy="0 0 0"/>
+    <mass value="13.707926719582613"/>
+    <inertia ixx="3.079113" iyy="3.044235" izz="0.265164" ixy="0.000121" iyz="-0.029213" ixz="0.005154"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_shoulder_pitch_1">
+  <inertial>
+    <origin xyz="0.06653481362210537 -0.004236370410049858 -3.046353736146923e-05" rpy="0 0 0"/>
+    <mass value="1.04404534365503"/>
+    <inertia ixx="0.00115" iyy="0.001623" izz="0.001306" ixy="1.4e-05" iyz="1e-06" ixz="1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.149153 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_shoulder_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.149153 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_shoulder_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_shoulder_roll_1">
+  <inertial>
+    <origin xyz="0.00016569691326132063 0.00014387926740236368 -0.08865091887703269" rpy="0 0 0"/>
+    <mass value="0.8433845035406767"/>
+    <inertia ixx="0.001652" iyy="0.001531" izz="0.000924" ixy="0.0" iyz="-2.6e-05" ixz="3e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.219653 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_shoulder_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.219653 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_shoulder_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_shoulder_yaw_1">
+  <inertial>
+    <origin xyz="0.0007953828042635835 5.663987271312121e-05 -0.1368894405372656" rpy="0 0 0"/>
+    <mass value="0.8437960212138241"/>
+    <inertia ixx="0.002558" iyy="0.002392" izz="0.000714" ixy="0.0" iyz="-6e-06" ixz="4.4e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.219653 -0.11452 -0.57037" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_shoulder_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.219653 -0.11452 -0.57037" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_shoulder_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_elbow_pitch_1">
+  <inertial>
+    <origin xyz="-0.00014896965348074054 0.006531450696007329 -0.04736919101235093" rpy="0 0 0"/>
+    <mass value="0.2498009409968443"/>
+    <inertia ixx="0.000459" iyy="0.000569" izz="0.00029" ixy="2e-06" iyz="3.9e-05" ixz="-1.2e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.219653 -0.11452 -0.41237" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_elbow_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.219653 -0.11452 -0.41237" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_elbow_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_wrist_yaw_1">
+  <inertial>
+    <origin xyz="-0.00026691308920984147 0.00046020800095789016 -0.05023183585613061" rpy="0 0 0"/>
+    <mass value="0.20350548742216826"/>
+    <inertia ixx="0.000175" iyy="0.000198" izz="7.8e-05" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.218653 -0.1146 -0.31865" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_wrist_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.218653 -0.1146 -0.31865" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_wrist_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_wrist_roll_1">
+  <inertial>
+    <origin xyz="-3.7263652385988166e-07 -1.1546044448307313e-07 -3.7209191255938023e-08" rpy="0 0 0"/>
+    <mass value="0.00666298370921849"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.218403 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_wrist_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.218403 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_wrist_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_wrist_pitch_1">
+  <inertial>
+    <origin xyz="2.403627940988917e-06 0.007058022271247605 -0.04529240869502932" rpy="0 0 0"/>
+    <mass value="0.1599770589701697"/>
+    <inertia ixx="0.0001" iyy="0.000129" izz="7.9e-05" ixy="0.0" iyz="1e-06" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.218403 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_wrist_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.218403 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_wrist_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_crank_a_1">
+  <inertial>
+    <origin xyz="0.01790909228215612 0.009792311205961524 -1.8183021815998401e-07" rpy="0 0 0"/>
+    <mass value="0.007226221109610482"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.230403 -0.133554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_crank_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.230403 -0.133554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_crank_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_rod_a_1">
+  <inertial>
+    <origin xyz="6.43870548579506e-05 6.641007667829157e-05 -0.04837504844465823" rpy="0 0 0"/>
+    <mass value="0.035918431663983626"/>
+    <inertia ixx="4.4e-05" iyy="4.4e-05" izz="1e-06" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.258403 -0.147554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_rod_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.258403 -0.147554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_rod_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_crank_b_1">
+  <inertial>
+    <origin xyz="-0.017910379531877185 0.009791621766977482 9.123017530809907e-06" rpy="0 0 0"/>
+    <mass value="0.007230148740160772"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.206403 -0.133554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_crank_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.206403 -0.133554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_crank_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_rod_b_1">
+  <inertial>
+    <origin xyz="7.167578871691838e-05 -7.053100035778193e-05 -0.03412504535992528" rpy="0 0 0"/>
+    <mass value="0.03228188278352769"/>
+    <inertia ixx="1.8e-05" iyy="1.8e-05" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.178403 -0.147554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_rod_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.178403 -0.147554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_rod_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_gripper_horn_1">
+  <inertial>
+    <origin xyz="-1.0642364973723062e-06 -0.0008665547510525035 2.6745134475314458e-05" rpy="0 0 0"/>
+    <mass value="0.004671798127672826"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="0.0" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.218403 -0.10386 -0.14619" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_gripper_horn_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.218403 -0.10386 -0.14619" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_gripper_horn_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_outer_follower_1">
+  <inertial>
+    <origin xyz="-0.010000377511319436 -2.619834642988983e-06 -0.01732095325905514" rpy="0 0 0"/>
+    <mass value="0.003256257131622395"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="0.0" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.262403 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.262403 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_outer_rocker_1">
+  <inertial>
+    <origin xyz="-0.006379433495848408 -2.635568812747735e-06 -0.009827923379472456" rpy="0 0 0"/>
+    <mass value="0.006660296336755394"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.250903 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.250903 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_outer_finger_1">
+  <inertial>
+    <origin xyz="-0.002007263260988351 -2.6197737293121026e-06 -0.03365703982538479" rpy="0 0 0"/>
+    <mass value="0.06004217902489636"/>
+    <inertia ixx="3.3e-05" iyy="3.5e-05" izz="4e-06" ixy="-0.0" iyz="-0.0" ixz="-5e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.230903 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.230903 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_outer_coupler_1">
+  <inertial>
+    <origin xyz="0.017118478120482034 -0.0026023362128635846 -0.0010819357486418768" rpy="0 0 0"/>
+    <mass value="0.0019331173765129819"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.228896 -0.0995 -0.142904" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.228896 -0.0995 -0.142904" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_outer_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_inner_follower_1">
+  <inertial>
+    <origin xyz="0.009999622488679027 -2.6198346425726493e-06 -0.017320953259054347" rpy="0 0 0"/>
+    <mass value="0.0032562571316223964"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.174403 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.174403 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_inner_rocker_1">
+  <inertial>
+    <origin xyz="0.00637851303860304 -2.650852533925274e-06 -0.009827877154281572" rpy="0 0 0"/>
+    <mass value="0.0066490685001874055"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.185903 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.185903 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_inner_finger_1">
+  <inertial>
+    <origin xyz="0.0020070117580305302 -2.619773723469554e-06 -0.033659908140697324" rpy="0 0 0"/>
+    <mass value="0.06003662947091316"/>
+    <inertia ixx="3.3e-05" iyy="3.5e-05" izz="4e-06" ixy="0.0" iyz="-0.0" ixz="5e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.205903 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.205903 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_inner_coupler_1">
+  <inertial>
+    <origin xyz="-0.01709691779781891 -0.003102336212863696 0.0013802936900056684" rpy="0 0 0"/>
+    <mass value="0.0019331173765133943"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.207988 -0.0995 -0.149747" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.207988 -0.0995 -0.149747" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_inner_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_caster_fork_1">
+  <inertial>
+    <origin xyz="-2.3678990139219813e-06 0.00852822580600815 -0.008543436838220841" rpy="0 0 0"/>
+    <mass value="0.07378836784039074"/>
+    <inertia ixx="1.9e-05" iyy="2e-05" izz="2.1e-05" ixy="0.0" iyz="6e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.15368 -0.27412 0.46278" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_caster_fork_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.15368 -0.27412 0.46278" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_caster_fork_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_caster_wheel_1">
+  <inertial>
+    <origin xyz="-2.3678990141717815e-06 4.660085349772469e-06 2.826255427190727e-06" rpy="0 0 0"/>
+    <mass value="0.040000000000000015"/>
+    <inertia ixx="9e-06" iyy="7e-06" izz="7e-06" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.15368 -0.29659 0.49259" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_caster_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.15368 -0.29659 0.49259" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_caster_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_shoulder_pitch_1">
+  <inertial>
+    <origin xyz="-0.06671674791211077 -0.002555360417333022 -2.9216832533318637e-05" rpy="0 0 0"/>
+    <mass value="1.0940458170135383"/>
+    <inertia ixx="0.001236" iyy="0.001666" izz="0.001393" ixy="-7e-06" iyz="1e-06" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.140847 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_shoulder_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.140847 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_shoulder_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_shoulder_roll_1">
+  <inertial>
+    <origin xyz="-0.00015713857361165928 0.00013557857576793064 -0.09102124514864984" rpy="0 0 0"/>
+    <mass value="0.8933845062510758"/>
+    <inertia ixx="0.001758" iyy="0.001637" izz="0.000967" ixy="-0.0" iyz="-2.7e-05" ixz="-3e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.211347 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_shoulder_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.211347 -0.11452 -0.69587" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_shoulder_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_shoulder_yaw_1">
+  <inertial>
+    <origin xyz="0.0009266318832839016 5.323390571511377e-05 -0.1380705676609401" rpy="0 0 0"/>
+    <mass value="0.8937960242667056"/>
+    <inertia ixx="0.002621" iyy="0.002479" izz="0.00078" ixy="0.0" iyz="-6e-06" ixz="-1.3e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.211347 -0.11452 -0.57037" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_shoulder_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.211347 -0.11452 -0.57037" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_shoulder_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_elbow_pitch_1">
+  <inertial>
+    <origin xyz="-0.0001778784325730809 0.006402415901784364 -0.04810992974247663" rpy="0 0 0"/>
+    <mass value="0.2548429263781258"/>
+    <inertia ixx="0.00047" iyy="0.000581" izz="0.000292" ixy="-2e-06" iyz="3.8e-05" ixz="1.3e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.211347 -0.11452 -0.41237" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_elbow_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.211347 -0.11452 -0.41237" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_elbow_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_wrist_yaw_1">
+  <inertial>
+    <origin xyz="0.0002625608551876102 0.00045387886169752367 -0.04954041066597514" rpy="0 0 0"/>
+    <mass value="0.20635338809772794"/>
+    <inertia ixx="0.000182" iyy="0.000205" izz="7.8e-05" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.210347 -0.1146 -0.31865" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_wrist_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.210347 -0.1146 -0.31865" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_wrist_yaw_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_wrist_roll_1">
+  <inertial>
+    <origin xyz="-3.6316149598647485e-07 -1.154604443998064e-07 -3.7209191172671296e-08" rpy="0 0 0"/>
+    <mass value="0.006662983709218487"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.210097 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_wrist_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.210097 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_wrist_roll_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_wrist_pitch_1">
+  <inertial>
+    <origin xyz="-3.13515609273729e-06 0.007058024761928822 -0.04529230535499923" rpy="0 0 0"/>
+    <mass value="0.15997699159854736"/>
+    <inertia ixx="0.0001" iyy="0.000129" izz="7.9e-05" ixy="-0.0" iyz="1e-06" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.210097 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_wrist_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.210097 -0.114554 -0.211655" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_wrist_pitch_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_crank_a_1">
+  <inertial>
+    <origin xyz="-0.01789643310523667 0.009786725848219963 -1.820291251064532e-07" rpy="0 0 0"/>
+    <mass value="0.0072348803606791905"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.222097 -0.133554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_crank_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.222097 -0.133554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_crank_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_rod_a_1">
+  <inertial>
+    <origin xyz="-6.52411990137991e-05 6.641009386487706e-05 -0.0483750484175004" rpy="0 0 0"/>
+    <mass value="0.03591843165981123"/>
+    <inertia ixx="4.4e-05" iyy="4.4e-05" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.250097 -0.147554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_rod_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.250097 -0.147554 -0.282405" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_rod_a_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_crank_b_1">
+  <inertial>
+    <origin xyz="0.017923017738309066 0.00979719958737732 9.110869655326592e-06" rpy="0 0 0"/>
+    <mass value="0.007221508678103519"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.198097 -0.133554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_crank_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.198097 -0.133554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_crank_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_rod_b_1">
+  <inertial>
+    <origin xyz="-7.254320878721798e-05 -7.053099649209638e-05 -0.034125045354174294" rpy="0 0 0"/>
+    <mass value="0.03228188278268532"/>
+    <inertia ixx="1.8e-05" iyy="1.8e-05" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.170097 -0.147554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_rod_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.170097 -0.147554 -0.253905" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_rod_b_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_gripper_horn_1">
+  <inertial>
+    <origin xyz="3.2843845607088973e-07 -0.0008665547510524341 2.6745134475342214e-05" rpy="0 0 0"/>
+    <mass value="0.004667336047321659"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="0.0" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.210097 -0.10386 -0.14619" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_gripper_horn_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.210097 -0.10386 -0.14619" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_gripper_horn_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_outer_follower_1">
+  <inertial>
+    <origin xyz="0.009999641713303031 -2.6198346429473496e-06 -0.017320953259055208" rpy="0 0 0"/>
+    <mass value="0.003256257131622398"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.254097 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.254097 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_outer_rocker_1">
+  <inertial>
+    <origin xyz="0.006378667158445733 -2.650852534064052e-06 -0.009827877154283918" rpy="0 0 0"/>
+    <mass value="0.006649068500187257"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.242597 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.242597 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_outer_finger_1">
+  <inertial>
+    <origin xyz="0.002007030982663166 -2.619773723649965e-06 -0.03365990814069805" rpy="0 0 0"/>
+    <mass value="0.06003662947091092"/>
+    <inertia ixx="3.3e-05" iyy="3.5e-05" izz="4e-06" ixy="0.0" iyz="-0.0" ixz="5e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.222597 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.222597 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_outer_coupler_1">
+  <inertial>
+    <origin xyz="-0.01711921391849494 -0.002602336212863543 -0.0010819357486419878" rpy="0 0 0"/>
+    <mass value="0.0019331173765129834"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.22059 -0.0995 -0.142904" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.22059 -0.0995 -0.142904" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_outer_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_inner_follower_1">
+  <inertial>
+    <origin xyz="-0.010000358286695016 -2.619834642600405e-06 -0.017320953259054417" rpy="0 0 0"/>
+    <mass value="0.003256257131622396"/>
+    <inertia ixx="0.0" iyy="1e-06" izz="0.0" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.166097 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.166097 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_follower_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_inner_rocker_1">
+  <inertial>
+    <origin xyz="-0.006379279375546554 -2.6355688125256904e-06 -0.009827923379470138" rpy="0 0 0"/>
+    <mass value="0.0066602963367555605"/>
+    <inertia ixx="2e-06" iyy="2e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="-1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.177597 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.177597 -0.10206 -0.128163" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_rocker_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_inner_finger_1">
+  <inertial>
+    <origin xyz="-0.002007244036355438 -2.6197737291733247e-06 -0.03365703982538437" rpy="0 0 0"/>
+    <mass value="0.060042179024899056"/>
+    <inertia ixx="3.3e-05" iyy="3.5e-05" izz="4e-06" ixy="-0.0" iyz="-0.0" ixz="-5e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.197597 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.197597 -0.10206 -0.093521" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_finger_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_inner_coupler_1">
+  <inertial>
+    <origin xyz="0.017097181999799205 -0.003102336212863696 0.001380293690005585" rpy="0 0 0"/>
+    <mass value="0.0019348589236994407"/>
+    <inertia ixx="0.0" iyy="0.0" izz="0.0" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.199683 -0.0995 -0.149747" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.199683 -0.0995 -0.149747" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_inner_coupler_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_drive_wheel_1">
+  <inertial>
+    <origin xyz="-0.005426289623357727 -4.808152403772137e-06 7.528612014251479e-06" rpy="0 0 0"/>
+    <mass value="0.5630592972286322"/>
+    <inertia ixx="0.002353" iyy="0.001293" izz="0.001293" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.17168 0.02548 0.42614" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_drive_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.17168 0.02548 0.42614" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_drive_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_caster_fork_1">
+  <inertial>
+    <origin xyz="-2.3678990139219813e-06 0.008528225806001266 -0.008543436838220897" rpy="0 0 0"/>
+    <mass value="0.07378836784039078"/>
+    <inertia ixx="1.9e-05" iyy="2e-05" izz="2.1e-05" ixy="0.0" iyz="6e-06" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.14536 -0.27412 0.46278" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_caster_fork_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.14536 -0.27412 0.46278" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_caster_fork_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_caster_wheel_1">
+  <inertial>
+    <origin xyz="-2.367899014282804e-06 4.660085342833575e-06 2.8262554273572604e-06" rpy="0 0 0"/>
+    <mass value="0.03999999999999999"/>
+    <inertia ixx="9e-06" iyy="7e-06" izz="7e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.14536 -0.29659 0.49259" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_caster_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.14536 -0.29659 0.49259" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/right_caster_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_drive_wheel_1">
+  <inertial>
+    <origin xyz="0.005412318563577545 -4.808152395591181e-06 7.528612051277417e-06" rpy="0 0 0"/>
+    <mass value="0.5630592972286326"/>
+    <inertia ixx="0.002353" iyy="0.001293" izz="0.001293" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.18 0.02548 0.42614" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_drive_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.18 0.02548 0.42614" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://caston_dual_arm_urdf_description/meshes/left_drive_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="left_shoulder_pitch_joint" type="continuous">
+  <origin xyz="0.149153 0.11452 0.69587" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="left_shoulder_pitch_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="left_shoulder_roll_joint" type="continuous">
+  <origin xyz="0.0705 0.0 0.0" rpy="0 0 0"/>
+  <parent link="left_shoulder_pitch_1"/>
+  <child link="left_shoulder_roll_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_shoulder_yaw_joint" type="continuous">
+  <origin xyz="0.0 0.0 -0.1255" rpy="0 0 0"/>
+  <parent link="left_shoulder_roll_1"/>
+  <child link="left_shoulder_yaw_1"/>
+  <axis xyz="0.0 0.0 1.0"/>
+</joint>
+
+<joint name="left_elbow_pitch_joint" type="continuous">
+  <origin xyz="0.0 0.0 -0.158" rpy="0 0 0"/>
+  <parent link="left_shoulder_yaw_1"/>
+  <child link="left_elbow_pitch_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="left_wrist_yaw_joint" type="continuous">
+  <origin xyz="-0.001 8e-05 -0.09372" rpy="0 0 0"/>
+  <parent link="left_elbow_pitch_1"/>
+  <child link="left_wrist_yaw_1"/>
+  <axis xyz="0.0 0.0 1.0"/>
+</joint>
+
+<joint name="left_wrist_roll_joint" type="continuous">
+  <origin xyz="-0.00025 -4.6e-05 -0.106995" rpy="0 0 0"/>
+  <parent link="left_wrist_yaw_1"/>
+  <child link="left_wrist_roll_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_wrist_pitch_joint" type="continuous">
+  <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  <parent link="left_wrist_roll_1"/>
+  <child link="left_wrist_pitch_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="left_crank_a_joint" type="revolute">
+  <origin xyz="0.01175 0.018954 -0.036245" rpy="0 0 0"/>
+  <parent link="left_wrist_yaw_1"/>
+  <child link="left_crank_a_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="1.308997" lower="-1.308997" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_rod_a_joint" type="continuous">
+  <origin xyz="0.028 0.014 0.0" rpy="0 0 0"/>
+  <parent link="left_crank_a_1"/>
+  <child link="left_rod_a_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_crank_b_joint" type="revolute">
+  <origin xyz="-0.01225 0.018954 -0.064745" rpy="0 0 0"/>
+  <parent link="left_wrist_yaw_1"/>
+  <child link="left_crank_b_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="1.308997" lower="-1.308997" effort="100" velocity="100"/>
+</joint>
+
+<joint name="left_rod_b_joint" type="continuous">
+  <origin xyz="-0.028 0.014 0.0" rpy="0 0 0"/>
+  <parent link="left_crank_b_1"/>
+  <child link="left_rod_b_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_gripper_horn_joint" type="continuous">
+  <origin xyz="0.0 -0.010694 -0.065465" rpy="0 0 0"/>
+  <parent link="left_wrist_pitch_1"/>
+  <child link="left_gripper_horn_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_outer_follower_joint" type="continuous">
+  <origin xyz="0.044 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="left_wrist_pitch_1"/>
+  <child link="left_outer_follower_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_outer_rocker_joint" type="continuous">
+  <origin xyz="0.0325 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="left_wrist_pitch_1"/>
+  <child link="left_outer_rocker_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_outer_finger_joint" type="continuous">
+  <origin xyz="-0.02 0.0 -0.034642" rpy="0 0 0"/>
+  <parent link="left_outer_rocker_1"/>
+  <child link="left_outer_finger_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_outer_coupler_joint" type="continuous">
+  <origin xyz="0.010493 -0.00436 -0.003286" rpy="0 0 0"/>
+  <parent link="left_gripper_horn_1"/>
+  <child link="left_outer_coupler_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_inner_follower_joint" type="continuous">
+  <origin xyz="-0.044 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="left_wrist_pitch_1"/>
+  <child link="left_inner_follower_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_inner_rocker_joint" type="continuous">
+  <origin xyz="-0.0325 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="left_wrist_pitch_1"/>
+  <child link="left_inner_rocker_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_inner_finger_joint" type="continuous">
+  <origin xyz="0.02 0.0 -0.034642" rpy="0 0 0"/>
+  <parent link="left_inner_rocker_1"/>
+  <child link="left_inner_finger_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_inner_coupler_joint" type="continuous">
+  <origin xyz="-0.010415 -0.00436 0.003557" rpy="0 0 0"/>
+  <parent link="left_gripper_horn_1"/>
+  <child link="left_inner_coupler_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="left_caster_fork_joint" type="continuous">
+  <origin xyz="0.15368 0.27412 -0.46278" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="left_caster_fork_1"/>
+  <axis xyz="0.0 0.0 1.0"/>
+</joint>
+
+<joint name="left_caster_wheel_joint" type="continuous">
+  <origin xyz="0.0 0.02247 -0.02981" rpy="0 0 0"/>
+  <parent link="left_caster_fork_1"/>
+  <child link="left_caster_wheel_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="right_shoulder_pitch_joint" type="continuous">
+  <origin xyz="-0.140847 0.11452 0.69587" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="right_shoulder_pitch_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="right_shoulder_roll_joint" type="continuous">
+  <origin xyz="-0.0705 0.0 0.0" rpy="0 0 0"/>
+  <parent link="right_shoulder_pitch_1"/>
+  <child link="right_shoulder_roll_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_shoulder_yaw_joint" type="continuous">
+  <origin xyz="0.0 0.0 -0.1255" rpy="0 0 0"/>
+  <parent link="right_shoulder_roll_1"/>
+  <child link="right_shoulder_yaw_1"/>
+  <axis xyz="0.0 0.0 1.0"/>
+</joint>
+
+<joint name="right_elbow_pitch_joint" type="continuous">
+  <origin xyz="0.0 0.0 -0.158" rpy="0 0 0"/>
+  <parent link="right_shoulder_yaw_1"/>
+  <child link="right_elbow_pitch_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="right_wrist_yaw_joint" type="continuous">
+  <origin xyz="0.001 8e-05 -0.09372" rpy="0 0 0"/>
+  <parent link="right_elbow_pitch_1"/>
+  <child link="right_wrist_yaw_1"/>
+  <axis xyz="0.0 0.0 1.0"/>
+</joint>
+
+<joint name="right_wrist_roll_joint" type="continuous">
+  <origin xyz="0.00025 -4.6e-05 -0.106995" rpy="0 0 0"/>
+  <parent link="right_wrist_yaw_1"/>
+  <child link="right_wrist_roll_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_wrist_pitch_joint" type="continuous">
+  <origin xyz="0.0 0.0 0.0" rpy="0 0 0"/>
+  <parent link="right_wrist_roll_1"/>
+  <child link="right_wrist_pitch_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="right_crank_a_joint" type="revolute">
+  <origin xyz="-0.01175 0.018954 -0.036245" rpy="0 0 0"/>
+  <parent link="right_wrist_yaw_1"/>
+  <child link="right_crank_a_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="1.308997" lower="-1.308997" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_rod_a_joint" type="continuous">
+  <origin xyz="-0.028 0.014 0.0" rpy="0 0 0"/>
+  <parent link="right_crank_a_1"/>
+  <child link="right_rod_a_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_crank_b_joint" type="revolute">
+  <origin xyz="0.01225 0.018954 -0.064745" rpy="0 0 0"/>
+  <parent link="right_wrist_yaw_1"/>
+  <child link="right_crank_b_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+  <limit upper="1.308997" lower="-1.308997" effort="100" velocity="100"/>
+</joint>
+
+<joint name="right_rod_b_joint" type="continuous">
+  <origin xyz="0.028 0.014 0.0" rpy="0 0 0"/>
+  <parent link="right_crank_b_1"/>
+  <child link="right_rod_b_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_gripper_horn_joint" type="continuous">
+  <origin xyz="0.0 -0.010694 -0.065465" rpy="0 0 0"/>
+  <parent link="right_wrist_pitch_1"/>
+  <child link="right_gripper_horn_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_outer_follower_joint" type="continuous">
+  <origin xyz="-0.044 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="right_wrist_pitch_1"/>
+  <child link="right_outer_follower_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_outer_rocker_joint" type="continuous">
+  <origin xyz="-0.0325 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="right_wrist_pitch_1"/>
+  <child link="right_outer_rocker_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_outer_finger_joint" type="continuous">
+  <origin xyz="0.02 0.0 -0.034642" rpy="0 0 0"/>
+  <parent link="right_outer_rocker_1"/>
+  <child link="right_outer_finger_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_outer_coupler_joint" type="continuous">
+  <origin xyz="-0.010493 -0.00436 -0.003286" rpy="0 0 0"/>
+  <parent link="right_gripper_horn_1"/>
+  <child link="right_outer_coupler_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_inner_follower_joint" type="continuous">
+  <origin xyz="0.044 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="right_wrist_pitch_1"/>
+  <child link="right_inner_follower_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_inner_rocker_joint" type="continuous">
+  <origin xyz="0.0325 -0.012494 -0.083492" rpy="0 0 0"/>
+  <parent link="right_wrist_pitch_1"/>
+  <child link="right_inner_rocker_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_inner_finger_joint" type="continuous">
+  <origin xyz="-0.02 0.0 -0.034642" rpy="0 0 0"/>
+  <parent link="right_inner_rocker_1"/>
+  <child link="right_inner_finger_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_inner_coupler_joint" type="continuous">
+  <origin xyz="0.010414 -0.00436 0.003557" rpy="0 0 0"/>
+  <parent link="right_gripper_horn_1"/>
+  <child link="right_inner_coupler_1"/>
+  <axis xyz="0.0 1.0 0.0"/>
+</joint>
+
+<joint name="right_drive_wheel_joint" type="continuous">
+  <origin xyz="-0.17168 -0.02548 -0.42614" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="right_drive_wheel_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="right_caster_fork_joint" type="continuous">
+  <origin xyz="-0.14536 0.27412 -0.46278" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="right_caster_fork_1"/>
+  <axis xyz="0.0 0.0 1.0"/>
+</joint>
+
+<joint name="right_caster_wheel_joint" type="continuous">
+  <origin xyz="0.0 0.02247 -0.02981" rpy="0 0 0"/>
+  <parent link="right_caster_fork_1"/>
+  <child link="right_caster_wheel_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+<joint name="left_drive_wheel_joint" type="continuous">
+  <origin xyz="0.18 -0.02548 -0.42614" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="left_drive_wheel_1"/>
+  <axis xyz="1.0 0.0 0.0"/>
+</joint>
+
+</robot>
